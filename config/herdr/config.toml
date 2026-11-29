@@ -24,7 +24,7 @@ herdr pane zoom --off --current
 herdr pane resize --direction right --amount 0.12 --current
 exec opencode
 '''
-description = "open opencode on the right"
+description = "open opencode on a pane to the right"
 
 [[keys.command]]
 key = "ctrl+left"
@@ -60,7 +60,3 @@ description = "open Sesh picker"
 [ui]
 sidebar_width = 18
 prompt_new_tab_name = false
-
-
-[experimental]
-kitty_graphics = true

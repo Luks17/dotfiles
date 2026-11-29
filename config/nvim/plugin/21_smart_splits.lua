@@ -11,7 +11,7 @@ Setup.later(function()
 
     local smart_splits = require('smart-splits')
     smart_splits.setup({
-        mux = { backend = 'smart-splits-backend-herdr' },
+        mux = { backend = 'smart-splits-backend-herdr', warn_if_unusable = false },
     })
 
     MapSet('n', '<C-h>', smart_splits.move_cursor_left)

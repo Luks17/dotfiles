@@ -42,6 +42,15 @@ Setup.later(function()
         mini_bufremove.delete()
         open_dashboard_if_last_buffer()
     end, 'Close current buffer')
+
+    MapSet('n', '<leader>bC', function()
+        local current = vim.api.nvim_get_current_buf()
+        for _, buf in ipairs(vim.api.nvim_list_bufs()) do
+            if buf ~= current and vim.api.nvim_buf_is_valid(buf) and vim.bo[buf].buflisted then
+                mini_bufremove.delete(buf)
+            end
+        end
+    end, 'Close all but current buffer')
 end)
 
 -- Show next key clues in a bottom right window.
