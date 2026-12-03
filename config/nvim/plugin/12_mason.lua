@@ -3,7 +3,13 @@ Setup.later(function()
         'https://github.com/mason-org/mason.nvim',
     })
 
-    require('mason').setup()
+    -- Needed until deps-lsp is included in the upstream mason registry
+    require('mason').setup({
+        registries = {
+            'github:mason-org/mason-registry',
+            'file:' .. vim.fn.stdpath('config') .. '/mason-registry',
+        },
+    })
     local registry = require('mason-registry')
     local tools = require('tools')
 

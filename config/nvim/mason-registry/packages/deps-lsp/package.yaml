@@ -1,0 +1,17 @@
+name: deps-lsp
+description: Universal dependency language server.
+homepage: https://github.com/bug-ops/deps-lsp
+licenses:
+  - MIT
+languages: []
+categories:
+  - LSP
+
+source:
+  id: pkg:github/bug-ops/deps-lsp@v7.0.0
+  asset:
+    - target: linux_x64_gnu
+      file: deps-lsp-x86_64-unknown-linux-gnu.tar.gz
+
+bin:
+  deps-lsp: deps-lsp
