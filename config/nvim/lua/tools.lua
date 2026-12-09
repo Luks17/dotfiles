@@ -59,12 +59,6 @@ local ensure_installed = {
     lsp('phpantom_lsp'),
     tool('pint'),
 
-    -- java
-    lsp('jdtls', nil, { auto_enable = false }),
-    tool('java-debug-adapter'),
-    tool('java-test'),
-    tool('palantir-java-format'),
-
     -- docker
     tool('hadolint'),
 

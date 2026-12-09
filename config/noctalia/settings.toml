@@ -21,7 +21,7 @@ width = 900
 cross_axis_padding = 0
 enabled = true
 main_axis_padding = 8
-pinned = [ "app.zen_browser.zen", "kitty", "org.gnome.Nautilus", "steam" ]
+pinned = [ "zen", "kitty", "org.gnome.Nautilus", "steam" ]
 reserve_space = false
 smart_auto_hide = true
 

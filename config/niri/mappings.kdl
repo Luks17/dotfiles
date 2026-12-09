@@ -1,7 +1,7 @@
 binds {
     // application commands
     Super+Return { spawn "kitty" "--single-instance"; }
-    Super+F { spawn "app.zen_browser.zen"; }
+    Super+F { spawn "zen-browser"; }
     Super+A { spawn "nautilus"; }
     Super+R { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     Super+Escape { spawn "noctalia" "msg" "panel-toggle" "session"; }

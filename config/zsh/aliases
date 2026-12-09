@@ -4,8 +4,6 @@ alias systeminfo="inxi -SPARM -GCDN -v1 -xGCRS"
 
 alias ls="eza"
 
-alias zen="app.zen_browser.zen"
-
 alias fzfp="fzf --preview 'bat --style=numbers --color=always {}'"
 
 alias init-nvm="source /usr/share/nvm/init-nvm.sh"

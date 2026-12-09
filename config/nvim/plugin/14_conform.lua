@@ -18,7 +18,6 @@ Setup.later(function()
             json5 = js_related_options,
             vue = js_related_options,
             sql = { 'sqruff', lsp_format = 'never' },
-            java = { 'palantir-java-format' },
         },
         format_on_save = {
             timeout_ms = 500,
