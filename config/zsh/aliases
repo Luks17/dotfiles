@@ -1,5 +1,3 @@
-alias vim="nvim"
-
 alias systeminfo="inxi -SPARM -GCDN -v1 -xGCRS"
 
 alias ls="eza"

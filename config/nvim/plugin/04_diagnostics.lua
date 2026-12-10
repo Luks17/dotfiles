@@ -10,7 +10,7 @@ vim.diagnostic.config({
 
 local og_virt_text
 local og_virt_line
-Setup.new_autocmd({ 'CursorMoved', 'DiagnosticChanged' }, {}, function()
+Setup.new_autocmd({ 'CursorMoved', 'DiagnosticChanged' }, '*', function()
     if og_virt_line == nil then og_virt_line = vim.diagnostic.config().virtual_lines end
 
     -- ignore if virtual_lines.current_line is disabled
@@ -33,4 +33,4 @@ Setup.new_autocmd({ 'CursorMoved', 'DiagnosticChanged' }, {}, function()
     end
 end, 'Show diagnostics virtual text if cursor not in line, else virtual lines')
 
-Setup.new_autocmd('ModeChanged', {}, function() pcall(vim.diagnostic.show) end, 'Redraw diagnostics on mode change')
+Setup.new_autocmd('ModeChanged', '*', function() pcall(vim.diagnostic.show) end, 'Redraw diagnostics on mode change')

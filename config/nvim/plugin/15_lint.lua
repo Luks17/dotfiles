@@ -9,7 +9,7 @@ Setup.later(function()
 
     Setup.new_autocmd(
         { 'BufWritePost', 'BufReadPost', 'InsertLeave' },
-        {},
+        '*',
         function() lint.try_lint() end,
         'Lint file on save'
     )

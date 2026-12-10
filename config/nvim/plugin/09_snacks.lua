@@ -1,7 +1,7 @@
 local setup_notifier = function(snacks)
     Setup.new_autocmd(
         'LspProgress',
-        {},
+        '*',
         ---@param ev {data: {client_id: integer, params: lsp.ProgressParams}}
         function(ev)
             local spinner = { '⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '⠏' }

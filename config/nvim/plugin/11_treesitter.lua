@@ -57,7 +57,7 @@ Setup.now_if_args(function()
         treesitter.install(parser)
     end
 
-    vim.wo[0][0].foldexpr = 'v:lua.vim.treesitter.foldexpr()'
+    vim.wo[0][0].foldexpr = vim.treesitter.foldexpr
     vim.wo[0][0].foldmethod = 'expr'
     vim.api.nvim_command('set nofoldenable')
 

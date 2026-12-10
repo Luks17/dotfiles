@@ -18,8 +18,13 @@ MapSet('v', '>', '>gv', 'Indent to the right')
 -- Blackhole register shortcut, useful for deleting without yanking using '_dd' or '_x'
 MapSet({ 'n', 'v' }, '_', '"_', 'Shortcout to blackhole register')
 
--- Clear highlights
-MapSet('n', '<Esc>', ':noh<CR>', 'Clear search highlights')
+-- Clear highlights and multicursor
+MapSet('n', '<Esc>', function()
+    vim.cmd.nohlsearch()
+
+    local ns = vim.api.nvim_create_namespace('nvim.multicursor')
+    vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
+end, 'Clear search highlights')
 
 -- Yank entire buffer without moving cursor
 MapSet('n', '<leader>by', ':%y+<CR>', 'Yank entire buffer')
@@ -35,7 +40,7 @@ MapSet('n', '<leader>lt', function() vim.lsp.codelens.enable(not vim.lsp.codelen
 -- Incremental selection
 MapSet({ 'n', 'x' }, '<enter>', function()
     if vim.treesitter.get_parser(nil, nil, { error = false }) then
-        require('vim.treesitter._select').select_parent(vim.v.count1)
+        vim.treesitter.select('parent', vim.v.count1)
     else
         vim.lsp.buf.selection_range(vim.v.count1)
     end
@@ -43,7 +48,7 @@ end, 'Select parent treesitter node or outer incremental lsp selections')
 
 MapSet({ 'n', 'x', 'o' }, '<backspace>', function()
     if vim.treesitter.get_parser(nil, nil, { error = false }) then
-        require('vim.treesitter._select').select_child(vim.v.count1)
+        vim.treesitter.select('child', vim.v.count1)
     else
         vim.lsp.buf.selection_range(-vim.v.count1)
     end
