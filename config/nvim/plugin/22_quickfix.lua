@@ -1,6 +1,6 @@
 Setup.later(function()
     vim.pack.add({
-        'https://github.com/kevinhwang91/nvim-bqf',
+        'https://github.com/Luks17/qfloat.nvim',
         'https://github.com/stevearc/quicker.nvim',
     })
 
@@ -8,7 +8,6 @@ Setup.later(function()
         { mode = 'n', keys = '<Leader>ox', desc = '+Quickfix' },
     })
 
-    require('bqf').setup()
     local quicker = require('quicker')
 
     quicker.setup({
