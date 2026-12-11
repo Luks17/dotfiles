@@ -1,0 +1,10 @@
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false
+xwayland = true
+
+[include]
+files = ["appearance.toml", "binds.toml", "input.toml", "noctalia.toml"]
+
+[environment]
+QT_QPA_PLATFORMTHEME = "gtk3"

@@ -1,0 +1,21 @@
+[layout]
+gap = 12
+mode = "scrolling"
+
+[layout.scrolling]
+center_underfull_strip = false
+
+[appearance]
+prefer_no_csd = true
+border_width = 4
+corner_radius = 6
+
+[[window_rule]]
+blur = true
+blur_optimized = true
+opacity = 0.95
+
+[animation]
+enabled = true
+curve = "easeout"
+duration_ms = 300

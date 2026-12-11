@@ -1,0 +1,78 @@
+[keybinds]
+
+# application commands
+"Mod+Return" = { action = "spawn kitty --single-instance", repeat = false }
+"Mod+F" = { action = "spawn zen-browser", repeat = false }
+"Mod+A" = { action = "spawn luciole", repeat = false }
+"Mod+R" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Escape" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
+
+# color pick
+"Mod+P" = { action = "spawn noctalia msg color-pick", repeat = false }
+
+# f-keys bindings
+"Mod+F1" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", repeat = false }
+"Mod+F2" = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+"Mod+F3" = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+"
+"Mod+F4" = "spawn noctalia msg brightness-down"
+"Mod+F5" = "spawn noctalia msg brightness-up"
+"Mod+F9" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", repeat = false }
+"Mod+F11" = { action = "window-toggle-fullscreen", repeat = false }
+
+# record screen
+"Mod+G" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", repeat = false }
+
+# screenshot
+"Print" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
+
+# workspace commands
+"Mod+C" = { action = "window-close", repeat = false }
+
+"Mod+1" = "workspace-switch --index 1"
+"Mod+2" = "workspace-switch --index 2"
+"Mod+3" = "workspace-switch --index 3"
+"Mod+4" = "workspace-switch --index 4"
+"Mod+5" = "workspace-switch --index 5"
+"Mod+6" = "workspace-switch --index 6"
+"Mod+7" = "workspace-switch --index 7"
+"Mod+8" = "workspace-switch --index 8"
+"Mod+9" = "workspace-switch --index 9"
+
+"Alt+1" = "column-move-to-workspace --index 1"
+"Alt+2" = "column-move-to-workspace --index 2"
+"Alt+3" = "column-move-to-workspace --index 3"
+"Alt+4" = "column-move-to-workspace --index 4"
+"Alt+5" = "column-move-to-workspace --index 5"
+"Alt+6" = "column-move-to-workspace --index 6"
+"Alt+7" = "column-move-to-workspace --index 7"
+"Alt+8" = "column-move-to-workspace --index 8"
+"Alt+9" = "column-move-to-workspace --index 9"
+
+"Mod+M" = { action = "window-toggle-maximize", repeat = false }
+"Mod+T" = { action = "window-toggle-floating", repeat = false }
+"Mod+O" = { action = "overview-toggle", repeat = false }
+"Mod+S" = "column-center"
+
+"Mod+Right" = "window-focus-right"
+"Mod+Left" = "window-focus-left"
+"Mod+Up" = "workspace-previous"
+"Mod+Down" = "workspace-next"
+
+"Mod+Shift+Right" = "column-move-right"
+"Mod+Shift+Left" = "column-move-left"
+"Mod+Shift+Up" = "column-move-to-workspace-previous"
+"Mod+Shift+Down" = "column-move-to-workspace-next"
+
+"Mod+Ctrl+WheelUp" = "zoom-in"
+"Mod+Ctrl+WheelDown" = "zoom-out"
+
+"Mod+Minus" = "window-modify-primary-extent -0.02"
+"Mod+Equal" = "window-modify-primary-extent +0.02"
+
+# overview
+[hot_corners.top_left]
+enabled = true
+delay_ms = 200
+action = "overview-open"

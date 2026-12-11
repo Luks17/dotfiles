@@ -2,74 +2,85 @@
 
 Personal dotfiles for Arch Linux.
 
-Includes Niri, NeoVim and Zsh configs.
+Includes Umbriel, Noctalia, Neovim and Zsh configs.
 
 ### Requirements
 
-Some packages are only available in the AUR.
+Some packages are from the AUR, others from flathub.
 
 If you don't use Arch Linux, search for these packages in your distro repos or compile from source.
 
-#### Common dependencies
+#### Basic stuff
 
 ```bash
-python rustup
+python rustup go npm flatpak flatseal yay
 ```
 
-#### Desktop
+#### System
 
 ```bash
-niri xdg-desktop-portal-gnome xdg-user-dirs noctalia libnotify zen-browser
+networkmanager networkmanager-openvpn openvpn wireplumber pipewire pipewire-alsa pipewire-pulse bluez bluez-utils gnome-keyring seahorse firewalld
 ```
 
 #### Fonts
 
 ```bash
-ttf-jetbrains-mono-nerd ttf-iosevka-nerd
-```
-
-#### Themes
-
-```bash
-adw-gtk-theme papirus-icon-theme
+inter-font ttf-jetbrains-mono-nerd ttf-iosevka-nerd noto-fonts-cjk
 ```
 
 #### Terminal
 
 ```bash
-zsh zsh-autosuggestions zsh-syntax-highlighting zsh-completions starship neovim herdr fzf zoxide bat kitty fd eza
+zsh zsh-autosuggestions zsh-syntax-highlighting zsh-completions kitty starship fd fzf zoxide bat eza ripgrep
 ```
 
-#### Utilities
+#### Desktop
 
 ```bash
-matugen nwg-look imagemagick wlsunset btop pfetch-rs cava polkit-gnome pavucontrol imv brightnessctl nm-connection-editor upower xwayland-satellite
+umbriel xdg-desktop-portal-umbriel xdg-desktop-portal-gtk cliphist noctalia xdg-user-dirs libnotify zen-browser-bin luciole
 ```
 
-#### Optional (but nice to have)
+#### Theming
 
-##### Flatpak
 ```bash
-flatpak flatseal
+matugen nwg-look adw-gtk-theme papirus-icon-theme
 ```
 
-##### Writing
+#### Media
 
 ```bash
-obsidian libreoffice
+imv cava mpv mpv-mpris pavucontrol kdenlive gpu-screen-recorder krita obs-studio
+```
+
+#### Other utilities
+
+```bash
+ imagemagick htop btop pfetch-rs nm-connection-editor upower tlp jq yt-dlp 7zip zip unzip unrar wget tree reflector
+```
+
+#### Coding
+
+```bash
+neovim tree-sitter-cli docker docker-compose code herdr-bin opencode beekeeper-studio-bin bruno
+```
+
+#### Writing
+
+```bash
+obsidian onlyoffice
 
 # latex stuff
-texlive-basic zathura-pdf-poppler texlive-binextra texlive-latex texlive-latexrecommended texlive-latexextra texlive-fontsrecommended texlive-bibtexextra texlive-mathscience texlive-langenglish-2025.2-3  texlive-langportuguese-2025.2-3
+texlive-basic zathura-pdf-poppler texlive-binextra texlive-latex texlive-latexrecommended texlive-latexextra texlive-fontsrecommended texlive-bibtexextra texlive-mathscience texlive-langenglish texlive-langportuguese
 ```
 
-##### Media
+#### Gaming
 
 ```bash
-kdenlive mpv gpu-screen-recorder krita
+steam wine wine-mono lutris prismlauncher melonds
 ```
 
-##### Others
+#### Others
 
 ```bash
-firewalld qbittorrent gnome-disk-utility bottles nautilus
+qbittorrent uget gnome-disk-utility bottles proton-vpn-gtk-app google-chrome gnome-fonts gnome-calculator gnome-characters
 ```

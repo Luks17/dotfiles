@@ -1,7 +1,7 @@
 
-### I/O pre-instant prompt
+### Init session
 if [[ "$(tty)" == "/dev/tty1" ]]; then
-  niri-session
+  start-umbriel
 fi
 
 

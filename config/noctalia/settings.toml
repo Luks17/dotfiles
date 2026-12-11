@@ -21,7 +21,7 @@ width = 900
 cross_axis_padding = 0
 enabled = true
 main_axis_padding = 8
-pinned = [ "zen", "kitty", "org.gnome.Nautilus", "steam" ]
+pinned = [ "zen", "kitty", "dev.noctalia.luciole", "steam" ]
 reserve_space = false
 smart_auto_hide = true
 
@@ -46,12 +46,41 @@ behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
 [lockscreen_widgets]
 enabled = true
 schema_version = 2
-widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001" ]
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001", "lockscreen-login-box@HEADLESS-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
     major_interval = 4
     visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HEADLESS-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 640.0
+    cy = 538.0
+    output = "HEADLESS-1"
+    placement_height = 720.0
+    placement_width = 1280.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HEADLESS-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
     [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
     box_height = 196.0
@@ -76,6 +105,8 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -125,6 +156,7 @@ enabled = [ "noctalia/screen_recorder" ]
 avatar_path = "/home/luks/Documents/dotfiles/avatar.jpg"
 clipboard_history_max_entries = 1000
 font_family = "Inter"
+polkit_agent = true
 
     [shell.launcher]
     app_grid = true
@@ -135,6 +167,9 @@ font_family = "Inter"
     session_position = "center"
     transparency_mode = "soft"
 
+    [shell.screenshot]
+    directory = "~/Pictures/Screenshots"
+
     [shell.session]
     grid = false
 
@@ -142,17 +177,20 @@ font_family = "Inter"
 builtin = "Kanagawa"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "niri" ]
+    builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "kitty", "umbriel" ]
 
 [wallpaper]
 directory = "/home/luks/Pictures/Wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/luks/Pictures/Wallpapers/forest.jpg"
+    path = "/home/luks/Pictures/Wallpapers/cat.jpg"
 
     [wallpaper.last]
-    path = "/home/luks/Pictures/Wallpapers/forest.jpg"
+    path = "/home/luks/Pictures/Wallpapers/cat.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/luks/Pictures/Wallpapers/cat.jpg"
 
 [widget.active_window]
 icon_size = 22
